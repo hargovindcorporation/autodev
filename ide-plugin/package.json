@@ -1,0 +1,48 @@
+{
+  "name": "autodev-agents",
+  "displayName": "AutoDev Agents",
+  "description": "IDE sidebar for AutoDev Team SDLC agents",
+  "version": "1.0.0",
+  "publisher": "autodev",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:autodevAgentsSidebar"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "autodev-agents",
+          "title": "AutoDev Agents",
+          "icon": "media/robot.svg"
+        }
+      ]
+    },
+    "views": {
+      "autodev-agents": [
+        {
+          "id": "autodevAgentsSidebar",
+          "name": "AutoDev Agents"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "axios": "^1.7.9"
+  }
+}
